@@ -1,0 +1,24 @@
+<details>
+  <summary>:spiral_calendar: <b>회의록</b></summary>
+  <ul>
+    <li><a href=https://github.com/whole-cloud/cloud-manage/wiki/2-23(%ED%99%94)">02/23(화)</a></li>
+  </ul>
+</details>
+
+<details>
+  <summary>:mag: <b>기획</b></summary>
+  <ul>
+    <li><a href="https://www.figma.com/file/r4WDKY5nuAUny7h9EYziD0/space-cloud_wireframe?node-id=0%3A1">초기 시안 - 와이어 프레임</a></li>
+    <li><a href="https://www.figma.com/proto/r4WDKY5nuAUny7h9EYziD0/space-cloud_wireframe?node-id=17%3A102&viewport=-56%2C-3825%2C1.6725103855133057&scaling=scale-down">초기 시안 - 프로토타입</a></li>
+  </ul>
+</details>
+
+<details>
+  <summary>:hammer_and_wrench: <b>FE - 지식 공유</b></summary>
+</details>
+
+<details>
+  <summary>:package: <b>BE - 지식 공유</b></summary>
+  <ul>
+  </ul>
+</details>
