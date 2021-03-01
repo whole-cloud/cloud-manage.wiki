@@ -15,6 +15,9 @@
 
 <details>
   <summary>:hammer_and_wrench: <b>FE - 지식 공유</b></summary>
+  <ul>
+    <li><a href=https://github.com/whole-cloud/cloud-manage/wiki/FE-%EA%B3%A0%EB%AF%BC%ED%95%B4%EB%B3%BC-%EA%B2%83">고민해볼 것</a></li>
+  </ul>
 </details>
 
 <details>
