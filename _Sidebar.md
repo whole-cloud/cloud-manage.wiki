@@ -24,5 +24,7 @@
 <details>
   <summary>:package: <b>BE - 지식 공유</b></summary>
   <ul>
+<li><a href="https://github.com/whole-cloud/cloud-manage/wiki/Swagger">Swagger</a></li>
+<li><a href="https://github.com/whole-cloud/cloud-manage/wiki/ORM%EA%B3%BC-SQL-Mapper-(JPA%EC%99%80-Mybatis)">ORM과 SQL Mapper</a></li>
   </ul>
 </details>
