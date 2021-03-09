@@ -26,5 +26,6 @@
   <ul>
 <li><a href="https://github.com/whole-cloud/cloud-manage/wiki/Swagger">Swagger</a></li>
 <li><a href="https://github.com/whole-cloud/cloud-manage/wiki/ORM%EA%B3%BC-SQL-Mapper-(JPA%EC%99%80-Mybatis)">ORM과 SQL Mapper</a></li>
+<li><a href="https://github.com/whole-cloud/cloud-manage/wiki/%EC%8A%A4%ED%94%84%EB%A7%81%EB%B6%80%ED%8A%B8-JPA-%EC%82%AC%EC%9A%A9">스프링부트 JPA 사용</a></li>
   </ul>
 </details>
